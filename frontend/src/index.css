@@ -1188,3 +1188,132 @@ footer { background: var(--gray-bg); padding: 64px 64px 32px; border-top: 1px so
   .env-extra-grid  { grid-template-columns: 1fr !important; }
   .env-params      { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ═══════════════════════════════════════════════
+   ENERGY MONITORING PAGE — component styles
+   ═══════════════════════════════════════════════ */
+
+.energy-meter-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+
+/* ── Parameter grid ── */
+.energy-param-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 48px;
+}
+.energy-param-group {
+  background: var(--white);
+  border: 1px solid var(--gray-mid);
+  border-radius: 8px;
+  padding: 28px 24px;
+  border-top: 3px solid var(--orange);
+}
+.energy-param-group-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--orange);
+  margin-bottom: 16px;
+}
+.energy-param-chips { display: flex; flex-direction: column; gap: 8px; }
+.energy-param-chip {
+  font-size: 13px;
+  color: var(--ink);
+  background: var(--gray-bg);
+  border: 1px solid var(--gray-mid);
+  border-radius: 4px;
+  padding: 7px 12px;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+  cursor: default;
+}
+.energy-param-chip:hover {
+  background: var(--orange-pale);
+  border-color: rgba(240,120,48,0.3);
+  color: var(--orange);
+}
+
+/* ── Benefits grid ── */
+.energy-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 56px;
+}
+.energy-benefit-card {
+  background: var(--white);
+  border: 1px solid var(--gray-mid);
+  border-radius: 8px;
+  padding: 32px 24px;
+  border-top: 3px solid var(--orange);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.energy-benefit-card:hover {
+  box-shadow: 0 12px 28px rgba(240,120,48,0.09);
+  transform: translateY(-3px);
+}
+.energy-benefit-stat {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--orange);
+  letter-spacing: -1px;
+  margin-bottom: 6px;
+  line-height: 1;
+}
+.energy-benefit-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+.energy-benefit-desc {
+  font-size: 13px;
+  color: var(--gray-text);
+  line-height: 1.6;
+}
+
+/* ── Reporting grid ── */
+.energy-report-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 48px;
+}
+.energy-report-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 8px;
+  padding: 32px 24px;
+  transition: background 0.2s, border-color 0.2s;
+}
+.energy-report-card:hover {
+  background: rgba(255,255,255,0.07);
+  border-color: rgba(240,120,48,0.25);
+}
+.energy-report-icon { font-size: 28px; margin-bottom: 14px; display: block; }
+.energy-report-title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 10px;
+  letter-spacing: -0.2px;
+}
+.energy-report-desc { font-size: 13px; color: #A09A94; line-height: 1.6; }
+
+/* ── Sector emoji icon ── */
+.energy-sector-emoji { font-size: 28px; margin-bottom: 12px; display: block; line-height: 1; }
+
+/* ── Energy page responsive ── */
+@media (max-width: 992px) {
+  .energy-param-grid   { grid-template-columns: 1fr; }
+  .energy-benefits-grid { grid-template-columns: repeat(2, 1fr); }
+  .energy-report-grid  { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .energy-param-grid    { grid-template-columns: 1fr !important; }
+  .energy-benefits-grid { grid-template-columns: 1fr !important; }
+  .energy-report-grid   { grid-template-columns: 1fr !important; }
+}

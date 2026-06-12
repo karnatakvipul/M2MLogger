@@ -203,7 +203,7 @@ export default function Home() {
               <li>SMS / Email alarm escalation chains</li>
               <li>REST API &amp; webhook integrations</li>
             </ul>
-            <a href="#cta" className="cp-link">Explore WebFRONT <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></a>
+            <a href="/applications/energy-monitoring" className="cp-link">Explore WebFRONT <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></a>
           </div>
         </div>
       </section>
@@ -268,7 +268,7 @@ export default function Home() {
             <div className="app-tile-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8531F" strokeWidth="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></svg></div>
             <div className="app-tile-name">Energy Monitoring</div>
             <p className="app-tile-desc">Grid, DG and load consumption tracking across commercial &amp; industrial facilities.</p>
-            <a href="#cta" className="app-tile-link">Learn more →</a>
+            <a href="/applications/energy-monitoring" className="app-tile-link">Learn more →</a>
           </div>
           <div className="app-tile">
             <div className="app-tile-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8531F" strokeWidth="1.5"><path d="M20 14.66V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5.34" /><polygon points="18 2 22 6 12 16 8 16 8 12 18 2" /></svg></div>

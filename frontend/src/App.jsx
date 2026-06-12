@@ -3,6 +3,7 @@ import { Routes, Route, Link, useLocation } from 'react-router-dom';
 import Home from './pages/Home';
 import SolarEnergy from './pages/SolarEnergy';
 import EnvironmentMonitoring from './pages/EnvironmentMonitoring';
+import EnergyMonitoring from './pages/EnergyMonitoring';
 
 export default function App() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -53,7 +54,7 @@ export default function App() {
             <div className="dropdown-menu">
               <Link to="/applications/solar-energy" onClick={closeMobile}>Solar Energy Monitoring</Link>
               <Link to="/applications/environment-monitoring" onClick={closeMobile}>Environmental Monitoring</Link>
-              <Link to="#" onClick={closeMobile}>Energy Monitoring</Link>
+              <Link to="/applications/energy-monitoring" onClick={closeMobile}>Energy Monitoring</Link>
               <Link to="#" onClick={closeMobile}>Cold Storage Monitoring</Link>
               <Link to="#" onClick={closeMobile}>Intelligent Street Light</Link>
               <Link to="#" onClick={closeMobile}>Water Treatment</Link>
@@ -79,6 +80,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/applications/solar-energy" element={<SolarEnergy />} />
           <Route path="/applications/environment-monitoring" element={<EnvironmentMonitoring />} />
+          <Route path="/applications/energy-monitoring" element={<EnergyMonitoring />} />
         </Routes>
       </main>
 
@@ -121,7 +123,7 @@ export default function App() {
             <ul className="footer-links">
               <li><Link to="/applications/solar-energy">Solar &amp; Renewables</Link></li>
               <li><Link to="/applications/environment-monitoring">Environmental Monitoring</Link></li>
-              <li><Link to="#">Energy Monitoring</Link></li>
+              <li><Link to="/applications/energy-monitoring">Energy Monitoring</Link></li>
               <li><Link to="#">Oil &amp; Gas</Link></li>
               <li><Link to="#">Manufacturing</Link></li>
               <li><Link to="#">Water Treatment</Link></li>
