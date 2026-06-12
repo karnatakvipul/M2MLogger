@@ -171,7 +171,7 @@ export default function Home() {
               <li>Zero Export Control (net metering)</li>
               <li>Automated daily / monthly reports</li>
             </ul>
-            <a href="/applications/solar-energy" className="cp-link">Explore SolarFRONT™ <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></a>
+            <a href="/products/solarfront" className="cp-link">Explore SolarFRONT™ <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></a>
           </div>
 
           <div className="cp-card">
@@ -187,7 +187,7 @@ export default function Home() {
               <li>Automated violation alerts &amp; logs</li>
               <li>Multi-site compliance dashboard</li>
             </ul>
-            <a href="/applications/environment-monitoring" className="cp-link">Explore EnviroFRONT® <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></a>
+            <a href="/products/envirofront" className="cp-link">Explore EnviroFRONT® <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></a>
           </div>
 
           <div className="cp-card">
@@ -203,7 +203,7 @@ export default function Home() {
               <li>SMS / Email alarm escalation chains</li>
               <li>REST API &amp; webhook integrations</li>
             </ul>
-            <a href="/applications/energy-monitoring" className="cp-link">Explore WebFRONT <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></a>
+            <a href="/products/webfront" className="cp-link">Explore WebFRONT <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></a>
           </div>
         </div>
       </section>

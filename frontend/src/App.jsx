@@ -10,6 +10,10 @@ import WaterTreatment from './pages/WaterTreatment';
 import SmartGrid from './pages/SmartGrid';
 import SolarFront from './pages/SolarFront';
 import SolarFrontLogin from './pages/SolarFrontLogin';
+import EnviroFront from './pages/EnviroFront';
+import EnviroFrontLogin from './pages/EnviroFrontLogin';
+import WebFront from './pages/WebFront';
+import WebFrontLogin from './pages/WebFrontLogin';
 
 export default function App() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -31,7 +35,11 @@ export default function App() {
   const scrollToProducts     = makeScrollHandler('products');
   const scrollToCloudPlatform = makeScrollHandler('cloud-platform');
 
-  const isLoginPage = location.pathname === '/products/solarfront/login';
+  const isLoginPage = [
+    '/products/solarfront/login',
+    '/products/envirofront/login',
+    '/products/webfront/login',
+  ].includes(location.pathname);
 
   useEffect(() => {
     setIsMobileMenuOpen(false);
@@ -115,6 +123,10 @@ export default function App() {
           <Route path="/applications/smart-grid" element={<SmartGrid />} />
           <Route path="/products/solarfront" element={<SolarFront />} />
           <Route path="/products/solarfront/login" element={<SolarFrontLogin />} />
+          <Route path="/products/envirofront" element={<EnviroFront />} />
+          <Route path="/products/envirofront/login" element={<EnviroFrontLogin />} />
+          <Route path="/products/webfront" element={<WebFront />} />
+          <Route path="/products/webfront/login" element={<WebFrontLogin />} />
         </Routes>
       </main>
 

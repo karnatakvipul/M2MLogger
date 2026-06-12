@@ -1921,6 +1921,44 @@ footer { background: var(--gray-bg); padding: 64px 64px 32px; border-top: 1px so
   margin-top: 16px;
 }
 
+/* ── WebFRONT device card grid in hero ── */
+.wf-device-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-top: 6px;
+}
+.wf-device-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 6px;
+  padding: 8px 6px;
+  text-align: center;
+}
+.wf-device-proto {
+  font-size: 8px;
+  font-weight: 700;
+  font-family: monospace;
+  padding: 2px 5px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-bottom: 5px;
+}
+.wf-device-val {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.wf-device-label {
+  font-size: 8px;
+  color: #9A9590;
+  margin-top: 2px;
+}
+@media (max-width: 600px) {
+  .wf-device-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
 /* ── Responsive ── */
 @media (max-width: 900px) {
   .sf-login-root { flex-direction: column; }
