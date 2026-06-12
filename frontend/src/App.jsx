@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Routes, Route, Link, useLocation } from 'react-router-dom';
+import { Routes, Route, Link, useLocation, useNavigate } from 'react-router-dom';
 import Home from './pages/Home';
 import SolarEnergy from './pages/SolarEnergy';
 import EnvironmentMonitoring from './pages/EnvironmentMonitoring';
@@ -14,11 +14,32 @@ export default function App() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isAppDropdownOpen, setIsAppDropdownOpen] = useState(false);
   const location = useLocation();
+  const navigate = useNavigate();
+
+  const makeScrollHandler = (id) => (e) => {
+    e.preventDefault();
+    closeMobile();
+    if (location.pathname === '/') {
+      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+    } else {
+      navigate(`/#${id}`);
+    }
+  };
+
+  const scrollToProducts     = makeScrollHandler('products');
+  const scrollToCloudPlatform = makeScrollHandler('cloud-platform');
 
   useEffect(() => {
-    window.scrollTo(0, 0);
     setIsMobileMenuOpen(false);
     setIsAppDropdownOpen(false);
+    if (location.hash) {
+      const id = location.hash.slice(1);
+      setTimeout(() => {
+        document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+      }, 50);
+    } else {
+      window.scrollTo(0, 0);
+    }
   }, [location]);
 
   useEffect(() => {
@@ -66,8 +87,8 @@ export default function App() {
               <Link to="#" onClick={closeMobile}>Generator Management</Link>
             </div>
           </li>
-          <li><Link to="/" onClick={closeMobile}>Products</Link></li>
-          <li><Link to="#" onClick={closeMobile}>Cloud Platform</Link></li>
+          <li><a href="/#products" onClick={scrollToProducts}>Products</a></li>
+          <li><a href="/#cloud-platform" onClick={scrollToCloudPlatform}>Cloud Platform</a></li>
           <li><Link to="#" onClick={closeMobile}>Blogs</Link></li>
           <li><Link to="#" onClick={closeMobile}>Downloads</Link></li>
           <li><Link to="#" onClick={closeMobile}>Contact Us</Link></li>

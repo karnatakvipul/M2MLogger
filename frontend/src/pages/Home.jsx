@@ -131,7 +131,7 @@ export default function Home() {
       </div>
 
       {/* 3. HARDWARE PORTFOLIO */}
-      <section className="section section-gray">
+      <section id="products" className="section section-gray">
         <div className="section-eyebrow">Hardware Infrastructure</div>
         <div className="section-header">
           <div>
@@ -149,7 +149,7 @@ export default function Home() {
       </section>
 
       {/* 4. CLOUD PLATFORMS */}
-      <section className="section">
+      <section id="cloud-platform" className="section">
         <div className="section-eyebrow">Cloud Software</div>
         <div className="section-header">
           <div>
