@@ -1,0 +1,6 @@
+@M2MLogger.Api_HostAddress = http://localhost:5230
+
+GET {{M2MLogger.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
