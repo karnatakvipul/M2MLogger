@@ -286,13 +286,13 @@ export default function Home() {
             <div className="app-tile-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8531F" strokeWidth="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg></div>
             <div className="app-tile-name">Water Treatment</div>
             <p className="app-tile-desc">Flow meters, pump SCADA, tank levels and water quality parameters for municipal utilities.</p>
-            <a href="#cta" className="app-tile-link">Learn more →</a>
+            <a href="/applications/water-treatment" className="app-tile-link">Learn more →</a>
           </div>
           <div className="app-tile">
             <div className="app-tile-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8531F" strokeWidth="1.5"><rect x="1" y="6" width="22" height="12" rx="2" /><path d="M12 12h.01" /></svg></div>
             <div className="app-tile-name">Smart Grid</div>
             <p className="app-tile-desc">AMI infrastructure, feeder monitoring and distribution automation for power utilities.</p>
-            <a href="#cta" className="app-tile-link">Learn more →</a>
+            <a href="/applications/smart-grid" className="app-tile-link">Learn more →</a>
           </div>
           <div className="app-tile">
             <div className="app-tile-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8531F" strokeWidth="1.5"><rect x="2" y="7" width="20" height="14" rx="2" /><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /></svg></div>

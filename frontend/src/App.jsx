@@ -6,6 +6,8 @@ import EnvironmentMonitoring from './pages/EnvironmentMonitoring';
 import EnergyMonitoring from './pages/EnergyMonitoring';
 import ColdStorage from './pages/ColdStorage';
 import StreetLight from './pages/StreetLight';
+import WaterTreatment from './pages/WaterTreatment';
+import SmartGrid from './pages/SmartGrid';
 
 export default function App() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -59,8 +61,8 @@ export default function App() {
               <Link to="/applications/energy-monitoring" onClick={closeMobile}>Energy Monitoring</Link>
               <Link to="/applications/cold-storage-monitoring" onClick={closeMobile}>Cold Storage Monitoring</Link>
               <Link to="/applications/intelligent-street-light" onClick={closeMobile}>Intelligent Street Light</Link>
-              <Link to="#" onClick={closeMobile}>Water Treatment</Link>
-              <Link to="#" onClick={closeMobile}>Smart Grid</Link>
+              <Link to="/applications/water-treatment" onClick={closeMobile}>Water Treatment</Link>
+              <Link to="/applications/smart-grid" onClick={closeMobile}>Smart Grid</Link>
               <Link to="#" onClick={closeMobile}>Generator Management</Link>
             </div>
           </li>
@@ -85,6 +87,8 @@ export default function App() {
           <Route path="/applications/energy-monitoring" element={<EnergyMonitoring />} />
           <Route path="/applications/cold-storage-monitoring" element={<ColdStorage />} />
           <Route path="/applications/intelligent-street-light" element={<StreetLight />} />
+          <Route path="/applications/water-treatment" element={<WaterTreatment />} />
+          <Route path="/applications/smart-grid" element={<SmartGrid />} />
         </Routes>
       </main>
 
@@ -130,7 +134,7 @@ export default function App() {
               <li><Link to="/applications/energy-monitoring">Energy Monitoring</Link></li>
               <li><Link to="#">Oil &amp; Gas</Link></li>
               <li><Link to="#">Manufacturing</Link></li>
-              <li><Link to="#">Water Treatment</Link></li>
+              <li><Link to="/applications/water-treatment">Water Treatment</Link></li>
             </ul>
           </div>
 
