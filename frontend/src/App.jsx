@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Routes, Route, Link, useLocation } from 'react-router-dom';
 import Home from './pages/Home';
 import SolarEnergy from './pages/SolarEnergy';
+import EnvironmentMonitoring from './pages/EnvironmentMonitoring';
 
 export default function App() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -29,8 +30,8 @@ export default function App() {
   return (
     <>
       <nav className={isScrolled ? 'scrolled' : ''}>
-        <Link to="/" className="nav-logo">
-          M2M<span>Logger</span>
+        <Link to="/" className="nav-logo-img" aria-label="M2MLogger Home">
+          <img src="/logo.png" alt="M2MLogger" />
         </Link>
 
         <div className="mobile-menu-btn" onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)} aria-label="Toggle menu">
@@ -51,7 +52,7 @@ export default function App() {
             </a>
             <div className="dropdown-menu">
               <Link to="/applications/solar-energy" onClick={closeMobile}>Solar Energy Monitoring</Link>
-              <Link to="#" onClick={closeMobile}>Environmental Monitoring</Link>
+              <Link to="/applications/environment-monitoring" onClick={closeMobile}>Environmental Monitoring</Link>
               <Link to="#" onClick={closeMobile}>Energy Monitoring</Link>
               <Link to="#" onClick={closeMobile}>Cold Storage Monitoring</Link>
               <Link to="#" onClick={closeMobile}>Intelligent Street Light</Link>
@@ -77,6 +78,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/applications/solar-energy" element={<SolarEnergy />} />
+          <Route path="/applications/environment-monitoring" element={<EnvironmentMonitoring />} />
         </Routes>
       </main>
 
@@ -90,8 +92,8 @@ export default function App() {
       <footer>
         <div className="footer-grid">
           <div className="footer-brand">
-            <Link to="/" className="nav-logo">
-              M2M<span>Logger</span>
+            <Link to="/" className="nav-logo-img footer-logo" aria-label="M2MLogger Home">
+              <img src="/logo.png" alt="M2MLogger" />
             </Link>
             <p>Enterprise Industrial IoT solutions. Connecting physical assets to digital intelligence since 2014.</p>
             <div className="footer-socials">
@@ -118,7 +120,7 @@ export default function App() {
             <h4>Applications</h4>
             <ul className="footer-links">
               <li><Link to="/applications/solar-energy">Solar &amp; Renewables</Link></li>
-              <li><Link to="#">Environmental Monitoring</Link></li>
+              <li><Link to="/applications/environment-monitoring">Environmental Monitoring</Link></li>
               <li><Link to="#">Energy Monitoring</Link></li>
               <li><Link to="#">Oil &amp; Gas</Link></li>
               <li><Link to="#">Manufacturing</Link></li>

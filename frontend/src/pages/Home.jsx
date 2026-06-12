@@ -187,7 +187,7 @@ export default function Home() {
               <li>Automated violation alerts &amp; logs</li>
               <li>Multi-site compliance dashboard</li>
             </ul>
-            <a href="#cta" className="cp-link">Explore EnviroFRONT® <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></a>
+            <a href="/applications/environment-monitoring" className="cp-link">Explore EnviroFRONT® <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></a>
           </div>
 
           <div className="cp-card">
@@ -262,7 +262,7 @@ export default function Home() {
             <div className="app-tile-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8531F" strokeWidth="1.5"><circle cx="12" cy="12" r="10" /><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01" /></svg></div>
             <div className="app-tile-name">Environmental</div>
             <p className="app-tile-desc">CPCB-compliant AQMS, CEMS &amp; WQMS with automated regulatory data submission.</p>
-            <a href="#cta" className="app-tile-link">Learn more →</a>
+            <a href="/applications/environment-monitoring" className="app-tile-link">Learn more →</a>
           </div>
           <div className="app-tile">
             <div className="app-tile-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8531F" strokeWidth="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></svg></div>
