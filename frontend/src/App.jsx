@@ -4,6 +4,7 @@ import Home from './pages/Home';
 import SolarEnergy from './pages/SolarEnergy';
 import EnvironmentMonitoring from './pages/EnvironmentMonitoring';
 import EnergyMonitoring from './pages/EnergyMonitoring';
+import ColdStorage from './pages/ColdStorage';
 
 export default function App() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -55,7 +56,7 @@ export default function App() {
               <Link to="/applications/solar-energy" onClick={closeMobile}>Solar Energy Monitoring</Link>
               <Link to="/applications/environment-monitoring" onClick={closeMobile}>Environmental Monitoring</Link>
               <Link to="/applications/energy-monitoring" onClick={closeMobile}>Energy Monitoring</Link>
-              <Link to="#" onClick={closeMobile}>Cold Storage Monitoring</Link>
+              <Link to="/applications/cold-storage-monitoring" onClick={closeMobile}>Cold Storage Monitoring</Link>
               <Link to="#" onClick={closeMobile}>Intelligent Street Light</Link>
               <Link to="#" onClick={closeMobile}>Water Treatment</Link>
               <Link to="#" onClick={closeMobile}>Smart Grid</Link>
@@ -81,6 +82,7 @@ export default function App() {
           <Route path="/applications/solar-energy" element={<SolarEnergy />} />
           <Route path="/applications/environment-monitoring" element={<EnvironmentMonitoring />} />
           <Route path="/applications/energy-monitoring" element={<EnergyMonitoring />} />
+          <Route path="/applications/cold-storage-monitoring" element={<ColdStorage />} />
         </Routes>
       </main>
 

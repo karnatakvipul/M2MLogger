@@ -274,7 +274,7 @@ export default function Home() {
             <div className="app-tile-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8531F" strokeWidth="1.5"><path d="M20 14.66V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5.34" /><polygon points="18 2 22 6 12 16 8 16 8 12 18 2" /></svg></div>
             <div className="app-tile-name">Cold Storage</div>
             <p className="app-tile-desc">Continuous temperature &amp; humidity logging across cold chain warehouses and transport assets.</p>
-            <a href="#cta" className="app-tile-link">Learn more →</a>
+            <a href="/applications/cold-storage-monitoring" className="app-tile-link">Learn more →</a>
           </div>
           <div className="app-tile">
             <div className="app-tile-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8531F" strokeWidth="1.5"><circle cx="12" cy="12" r="3" /><path d="M12 2v4M12 18v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M2 12h4M18 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" /></svg></div>

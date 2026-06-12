@@ -1317,3 +1317,52 @@ footer { background: var(--gray-bg); padding: 64px 64px 32px; border-top: 1px so
   .energy-benefits-grid { grid-template-columns: 1fr !important; }
   .energy-report-grid   { grid-template-columns: 1fr !important; }
 }
+
+/* ═══════════════════════════════════════════════
+   COLD STORAGE PAGE — component styles
+   ═══════════════════════════════════════════════ */
+
+/* ── Chamber grid in hero dashboard ── */
+.cs-chamber-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.cs-chamber-pill {
+  background: var(--gray-bg);
+  border: 1px solid var(--gray-mid);
+  border-radius: 6px;
+  padding: 8px 10px;
+  text-align: center;
+}
+.cs-chamber-id   { font-size: 10px; color: var(--gray-light); margin-bottom: 2px; letter-spacing: 0.04em; }
+.cs-chamber-temp { font-family: var(--font-display); font-size: 17px; font-weight: 700; line-height: 1.1; }
+.cs-chamber-sp   { font-size: 10px; color: var(--gray-light); margin: 2px 0; }
+.cs-chamber-badge {
+  display: inline-block;
+  font-size: 9px; font-weight: 600;
+  padding: 2px 6px; border-radius: 10px;
+}
+
+/* ── How It Works — 5 columns for cold storage ── */
+.cs-hiw-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0;
+  position: relative;
+}
+.cs-hiw-grid .hiw-card          { border-right: none; }
+.cs-hiw-grid .hiw-card:last-child { border-right: 1px solid var(--gray-mid); }
+
+/* ── Cold storage page responsive ── */
+@media (max-width: 992px) {
+  .cs-hiw-grid       { grid-template-columns: 1fr 1fr !important; }
+  .cs-hiw-grid .hiw-card { border-right: 1px solid var(--gray-mid); }
+  .cs-hiw-grid .hiw-arrow { display: none; }
+  .cs-chamber-grid   { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .cs-hiw-grid     { grid-template-columns: 1fr !important; }
+  .cs-chamber-grid { grid-template-columns: repeat(2, 1fr); }
+}
