@@ -1366,3 +1366,67 @@ footer { background: var(--gray-bg); padding: 64px 64px 32px; border-top: 1px so
   .cs-hiw-grid     { grid-template-columns: 1fr !important; }
   .cs-chamber-grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ══════════════════════════════════════════════════
+   INTELLIGENT STREET LIGHT PAGE
+══════════════════════════════════════════════════ */
+
+/* ── Feeder status grid in hero dashboard ── */
+.sl-feeder-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sl-feeder-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.sl-feeder-row:last-child { border-bottom: none; }
+
+.sl-feeder-id {
+  font-size: 10px;
+  font-weight: 600;
+  color: #9A9590;
+  min-width: 68px;
+  font-family: monospace;
+  letter-spacing: 0.5px;
+}
+
+.sl-lamp-dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  flex: 1;
+  align-items: center;
+}
+
+.sl-lamp-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.sl-lamp-more {
+  font-size: 9px;
+  color: #9A9590;
+  margin-left: 2px;
+}
+
+.sl-feeder-kw {
+  font-size: 11px;
+  font-weight: 700;
+  font-family: var(--font-display);
+  min-width: 48px;
+  text-align: right;
+}
+
+/* ── Street light responsive ── */
+@media (max-width: 768px) {
+  .sl-feeder-row { flex-wrap: wrap; }
+  .sl-lamp-dots  { min-width: 0; }
+}
