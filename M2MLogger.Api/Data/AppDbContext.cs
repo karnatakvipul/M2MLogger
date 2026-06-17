@@ -44,11 +44,11 @@ namespace M2MLogger.Api.Data
                 new Product 
                 { 
                     Id = new Guid("c3d4e5f6-a7b8-9c0d-1e2f-3a4b5c6d7e8f"), 
-                    BadgeText = "RTU-X®", 
+                    BadgeText = "LogPro®", 
                     BadgeClass = "hw-badge-black", 
-                    Name = "RTU-X® Series", 
-                    Subtitle = "Solar-Ready Remote Terminal", 
-                    Description = "Solar-powered remote terminal unit for off-grid deployments. Integrated battery management and ultra-low power modes for multi-year autonomous operation.", 
+                    Name = "HydroMet", 
+                    Subtitle = "IoT Edge Gateway & Data-logger", 
+                    Description = "The LogPRO® HydroMET is a data-recorder & communication device for unattended acquisition of remote meteorological data. The datalogger has a high maintainability feature to reduce the down-time of AWS. The datalogger has easy adaptability for new types of meteorological sensors. The maintainability is achieved by using the concept of modularity, hot swappable plug & play concept in hardware design. The LogPRO® HydroMET can be used in remote areas where regular maintenance and inspection of the instrument is difficult.",
                     SkuCode = "RTUX", 
                     Specs = new List<string> { "Solar + battery power management", "Satellite / LTE dual-mode comms", "Plug-n-Play field deployment", "5+ year battery life (low-power)" } 
                 }
