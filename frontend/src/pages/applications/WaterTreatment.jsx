@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import DemoForm from '../components/DemoForm';
+import DemoForm from '../../components/DemoForm';
 
 const HOW_IT_WORKS = [
   {

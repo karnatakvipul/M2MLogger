@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import DemoForm from '../components/DemoForm';
+import DemoForm from '../../components/DemoForm';
 
 const CORE_CAPABILITIES = [
   {

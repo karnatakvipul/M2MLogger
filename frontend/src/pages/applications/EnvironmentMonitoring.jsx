@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import DemoForm from '../components/DemoForm';
+import DemoForm from '../../components/DemoForm';
 
 const ANALYZER_BRANDS = [
   'Codel', 'Dynoptic', 'Emerson', 'Enva', 'Forbes Marshall', 'Fuji',

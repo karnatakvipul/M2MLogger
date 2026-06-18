@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import DemoForm from '../components/DemoForm';
+import DemoForm from '../../components/DemoForm';
 
 const CORE_CAPABILITIES = [
   {
